@@ -1,7 +1,7 @@
 [package]
 name = "mod8trials"
-version = "0.1.0"
-description = "DDIG"
+version = "1.0.0"
+description = "Impairement Detection For Drivers"
 authors = ["me"]
 edition = "2021"
 
@@ -21,9 +21,13 @@ tauri-build = { version = "2", features = [] }
 tauri = { version = "2", features = [] }
 tauri-plugin-opener = "2"
 onnxruntime = { version = "0.0.14", features = [] } # .onnx
-hailors = "0.1.0"  # .hef
-ndarray = "0.15" 
-tokio = { version = "1", features = ["full"] }
+hailort = { version = "0.3", optional = true }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
 image = "0.24"
-serde = { version = "1", features = ["derive"] }
-serde_json = "1"
+base64 = "0.21"
+anyhow = "1.0"
+ort = { version = "2.0.0-rc.12", features = ["ndarray"] }
+ndarray = "0.17"
+[features]
+hailo = ["hailort"]

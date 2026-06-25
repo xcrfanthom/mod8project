@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "mod8trials",
+  "productName": "I.D-D",
   "version": "0.1.0",
-  "identifier": "com.phantom.mod8trials",
+  "identifier": "com.phantom.idd",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://localhost:1420",
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "mod8trials",
+        "title": "I.D-D",
         "width": 800,
         "height": 600
       }
@@ -23,6 +23,10 @@
   },
   "bundle": {
     "active": true,
+    "externalBin": [],
+    "resources": {
+      "models/*": "./models/"
+    },
     "targets": "all",
     "icon": [
       "icons/32x32.png",
